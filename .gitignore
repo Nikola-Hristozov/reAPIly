@@ -53,3 +53,11 @@ CodeCoverage/
 TestResult.xml
 nunit-*.xml
 /.vs
+
+# User-specific project files
+*.user
+
+# Local secrets / environment overrides - never commit real values
+.env
+appsettings.Local.json
+appsettings.*.local.json
